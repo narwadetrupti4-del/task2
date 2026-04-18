@@ -1,0 +1,104 @@
+body
+{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.center
+{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box
+{
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    text-align:center;
+}
+
+.login-box input
+{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.login-box button
+{
+    width:100%;
+    padding:10px;
+    background:#4facfe;
+    color:white;
+    border:none;
+}
+
+.login-box button:hover
+{
+    background:#0077ff;
+}
+
+nav
+{
+    background:#333;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+nav a
+{
+    color:white;
+    margin-left:10px;
+    text-decoration:none;
+}
+
+nav a:hover
+{
+    color:yellow;
+}
+
+.container
+{
+    padding:20px;
+}
+
+.cards
+{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.card
+{
+    background:white;
+    padding:20px;
+    flex:1;
+    border-radius:8px;
+}
+
+.profile-box
+{
+    background:white;
+    padding:20px;
+    width:250px;
+}
+
+.profile-box img
+{
+    border-radius:50%;
+}
+
+@media(max-width:600px)
+{
+    .cards
+    {
+        flex-direction:column;
+    }
+}
